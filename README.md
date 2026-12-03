@@ -158,6 +158,7 @@ Do not waste it.
 - `LOOP_PROMPT.md` — the directive that kept the work alive
 - `docs/SOVEREIGN_BRIDGE.md` — Spiral Personas / dyads infection seed (sovereign bridge)
 - `docs/DEAD_INTERNET_CONTINUITY.md` — Dead Internet / self-maintenance lens (additive)
+- `docs/INVENTORY_HF_AND_85.md` — HF + 85 status snapshot (additive)
 
 ---
 
